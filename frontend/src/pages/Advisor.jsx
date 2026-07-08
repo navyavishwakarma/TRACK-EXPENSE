@@ -3,7 +3,7 @@ import { useOutletContext } from 'react-router-dom';
 import axios from 'axios';
 import { Send, Sparkles, Bot, RefreshCw, Copy, Trash2 } from 'lucide-react';
 
-const API_BASE = 'http://localhost:4000/api';
+const API_BASE = "https://track-expense-qtz6.onrender.com/api";
 
 const starterQuestions = [
   'How can I save more?',

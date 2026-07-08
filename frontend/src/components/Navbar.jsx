@@ -19,7 +19,7 @@ import {
 import { useNavigate } from "react-router-dom";
 import axios from 'axios';
 
-const BASE_URL = 'http://localhost:4000/api'
+const BASE_URL = "https://track-expense-qtz6.onrender.com/api"
 
 const safeArrayFromResponse = (res) => {
     const body = res?.data;

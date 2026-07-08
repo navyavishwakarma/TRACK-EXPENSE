@@ -4,7 +4,7 @@ import axios from 'axios';
 import { Plus, Pencil, Trash2, Wallet2, Target, CalendarDays, TrendingUp, AlertCircle } from 'lucide-react';
 import CategoryMultiSelect from '../components/CategoryMultiSelect';
 
-const API_BASE = 'http://localhost:4000/api';
+const API_BASE = 'https://track-expense-qtz6.onrender.com/api';
 
 const initialForm = {
   name: '',

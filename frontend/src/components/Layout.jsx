@@ -6,7 +6,7 @@ import { Activity, ArrowDown, ArrowUp, Car, Clock, CreditCard, Info, Gift, Home,
 import axios from "axios";
 import { Outlet } from "react-router-dom";
 
-const API_BASE = "http://localhost:4000/api";
+const API_BASE = "https://track-expense-qtz6.onrender.com/api";
 const AIAdvisorChatbot = lazy(() => import("./AIAdvisorChatbot"));
 const CATEGORY_ICONS = {
   Food: <Utensils className="w-4 h-4" />,

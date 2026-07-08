@@ -3,7 +3,7 @@ import { useOutletContext } from 'react-router-dom';
 import axios from 'axios';
 import { Plus, Pencil, Trash2, Target, CalendarDays, Sparkles, Wallet2, TrendingUp } from 'lucide-react';
 
-const API_BASE = 'http://localhost:4000/api';
+const API_BASE = 'https://track-expense-qtz6.onrender.com/api';
 
 const initialForm = {
   name: '',
