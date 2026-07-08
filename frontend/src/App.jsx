@@ -12,7 +12,7 @@ import Profile from "./pages/Profile";
 import Budget from "./pages/Budget";
 import Goals from "./pages/Goals";
 
-const API_URL = "https://track-expense-qtz6.onrender.com/";
+const API_URL = "https://track-expense-qtz6.onrender.com";
 
 //to get transaction from localstorage
 const getTransactionsFromStorage = () =>{
